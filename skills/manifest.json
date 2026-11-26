@@ -1,0 +1,43 @@
+{
+  "packages": {
+    "f547eaac27854487b4b34dd029562045": {
+      "bindings": [],
+      "bytes": 1269,
+      "file_modes": {
+        "SKILL.md": 420
+      },
+      "files": 1,
+      "name": "manual-qa",
+      "native_loading": "UNVERIFIED",
+      "origin": {
+        "kind": "custom",
+        "url": null,
+        "version": null
+      },
+      "path": "skills/custom/manual-qa",
+      "reviewed_at": "2026-11-26T11:31:18Z",
+      "reviewed_by": "codex",
+      "sha256": "a39a281699ef627994db1eb8749c791fe0e0cd23f55105444aa065cf3d9b723d"
+    },
+    "ff2d4f98122d43ff8d71bf8204e3cb28": {
+      "bindings": [],
+      "bytes": 1649,
+      "file_modes": {
+        "SKILL.md": 420
+      },
+      "files": 1,
+      "name": "case-doc-intake",
+      "native_loading": "UNVERIFIED",
+      "origin": {
+        "kind": "custom",
+        "url": null,
+        "version": null
+      },
+      "path": "skills/custom/case-doc-intake",
+      "reviewed_at": "2026-11-26T11:31:18Z",
+      "reviewed_by": "codex",
+      "sha256": "dc857e6a31aaab87c0105887d8c42e9e9986a8e9da4e6e45f60029ec594c6d9e"
+    }
+  },
+  "version": 2
+}
